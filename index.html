@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RU - My Smart Daily Routine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>My Smart Daily Routine</h1>
+        <p>Mission 180 | Daily Learning Plan</p>
+
+        <h2>Weekly Schedule</h2>
+
+        <div class="days">
+            <button>Saturday</button>
+            <button>Sunday</button>
+            <button>Monday</button>
+            <button>Tuesday</button>
+            <button>Wednesday</button>
+            <button>Thursday</button>
+            <button>Friday</button>
+        </div>
+
+        <div class="routine">
+            <h2 id="todayHeading">Today's Routine</h2>
+
+            <!-- STEP 09 - Daily Progress -->
+
+        <div class="progress-summary">
+
+            <div class="progress-top">
+                <strong>Daily Progress</strong>
+                <span id="progressText">0/7 Completed - 0%</span>
+            </div>
+
+            <div class="progress-track" id="progressBar"
+                 role="progressbar"
+                 aria-label="Daily task completion"
+                 aria-valuemin="0"
+                 aria-valuemax="100"
+                 aria-valuenow="0">
+
+                <div class="progress-fill" id="progressFill"></div>
+
+            </div>
+
+        </div>
+            <div id="taskList">
+                <p>Your daily tasks will appear here.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
